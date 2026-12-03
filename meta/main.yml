@@ -1,6 +1,6 @@
 ---
 galaxy_info:
-  role_name: linux_k3s_bootstrap
+  role_name: ludus_k3s_bootstrap
   author: dotknewt
   description: Install a pinned native single-node K3s prerequisite.
   license: AGPL-3.0-or-later

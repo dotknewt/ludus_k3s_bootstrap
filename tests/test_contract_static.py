@@ -98,7 +98,7 @@ class K3sBootstrapContractStatic(unittest.TestCase):
 
     def test_metadata_and_platform_are_exact(self):
         metadata = ARTIFACTS.yaml(self, "meta/main.yml", dict)["galaxy_info"]
-        self.assertEqual(metadata["role_name"], "linux_k3s_bootstrap")
+        self.assertEqual(metadata["role_name"], "ludus_k3s_bootstrap")
         self.assertEqual(metadata["author"], "dotknewt")
         self.assertEqual(metadata["platforms"], [{"name": "Ubuntu", "versions": ["noble"]}])
 
