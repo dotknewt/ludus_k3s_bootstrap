@@ -13,7 +13,6 @@ Install a pinned native single-node K3s prerequisite.
 roles:
   - name: dotknewt.ludus_k3s_bootstrap
     src: https://github.com/dotknewt/ludus_k3s_bootstrap
-    version: 2.0.0
 ```
 
 ## Range Config
